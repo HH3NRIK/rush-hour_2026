@@ -1,0 +1,23 @@
+# Maven
+target/
+dependency-reduced-pom.xml
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+nbproject/
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Runtime artefacts
+logs/
+*.log
+data/
+savegame.xml
